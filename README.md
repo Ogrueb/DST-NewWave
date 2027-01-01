@@ -17,6 +17,8 @@ publishers. Deep Sea Tycoon and its content belong to their rights holders.
   32-bit build on Windows' own Direct3D 8 for PCs without Vulkan.
 - **Native Linux build** as a single AppImage. Point it at your game folder (a Windows install,
   one made under Wine, or a copied folder).
+- **Rewritten in Rust**, checked against the original code step by step. Damaged saves and broken
+  mods are refused with a message instead of corrupting memory.
 - **Modern resolutions, widescreen and high refresh rates**, borderless window or exclusive full screen,
   field of view, vsync and frame cap, and a text size setting.
 - **A full options window** in-game, with key rebinding, camera and zoom speed, edge scroll,
