@@ -121,6 +121,7 @@ Open an [issue](../../issues) and attach:
 
 ## Source
 
+The game is written in Rust (built with Rust 1.97.0); its source is not published here.
 This repository holds the releases, this documentation, the license notices and source of
 the libraries the port includes, and the patches applied to DXVK. If you are working on
 something related and need more technical detail, open an issue or send a message.
@@ -137,6 +138,6 @@ project is not affiliated with or endorsed by them. All other trademarks belong 
 
 It includes these libraries, each under its own licence; the texts are installed with the game
 and listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md):
-SDL 3 (zlib), DXVK (zlib), OpenAL Soft (LGPL 2), FFmpeg on Linux only (LGPL 2.1), libogg and
+Rust's `core` and `compiler_builtins` (MIT), SDL 3 (zlib), DXVK (zlib), OpenAL Soft (LGPL 2), FFmpeg on Linux only (LGPL 2.1), libogg and
 libvorbis in the Windows installer's music converter (BSD), stb_vorbis and stb_truetype (MIT or
 public domain), and the Liberation Sans font (SIL Open Font Licence).
