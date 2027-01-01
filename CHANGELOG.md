@@ -1,5 +1,43 @@
 # Changelog
 
+## 1.1
+
+The game's code is now Rust instead of C, rebuilt part by part and checked against the C at every
+step: saves, missions and whole played games give the same results. It plays the same as 1.0, with
+these differences:
+
+### Changes
+
+- The terrain-aware ground is now on by default: slope shading, caustics that fade on steep and
+  deep ground, and rock on slopes and silt in hollows. It is switched on once for players coming
+  from 1.0 too; each can still be switched off on the options window's View page.
+
+### Fixes
+
+- 64-bit build: a click ends the title screen, as in the original game. A second input of the
+  64-bit build that was read from the wrong place (turning) is fixed with it.
+- A crash during start-up now leaves a crash report too.
+- A save, mission map, player file or data file that is damaged (by hand, by a broken mod or by a
+  disk fault) is refused with a message that names the file and the reason, instead of letting the
+  game read or write memory that is not its own. Saves made by the game load as before.
+- A crafted save could keep the load screen busy for good; now it loads.
+- A mod's model whose animation frames do not match, or a picture or model file name of 260
+  characters or more, stops the game at load with a message naming the file.
+- A mod's bomb or shot that digs a hole under itself no longer stops the game.
+- Linux: a crash now leaves a crash report in `~/.local/share/deep-sea-tycoon/crashes/` and shows
+  where it is, as on Windows.
+- Linux: the graphics states recorded in play are prepared over the first frames at start-up, as on
+  64-bit Windows, so the first minutes stutter less.
+- Where the game would once have silently used the wrong memory, it now stops with a crash report
+  whose first line starts with `STOPPED` and says where. No such stop is known in normal play.
+
+### Under the hood
+
+- Built from Rust 1.97.0. Parts of Rust's own library are compiled into the game; their licence is
+  in the notices.
+- Calculations use SSE instead of the old x87 unit in every build, so results can differ from 1.0
+  in the last decimal places. No test showed a difference a player would notice.
+
 ## 1.0
 
 First public release. Compared with the original game:

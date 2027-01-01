@@ -13,6 +13,7 @@ AppImage's `usr/share/doc`).
 | [libogg](https://xiph.org/ogg/) / [libvorbis](https://xiph.org/vorbis/) | 1.3.5 / 1.3.7 | BSD 3-clause | the Windows installer's music converter (`dst_musicconv.exe`) | inside the converter |
 | [stb_vorbis](https://github.com/nothings/stb) | | MIT or public domain | playing Ogg music and sounds | inside the game program |
 | [stb_truetype](https://github.com/nothings/stb) | | MIT or public domain | text at any size (Linux) | inside the game program |
+| [Rust](https://github.com/rust-lang/rust) `core` and `compiler_builtins` | 1.97.0, unmodified | MIT ([text below](#rusts-library)) | parts of the Rust language's own library | inside the game program |
 | [Liberation Sans](https://github.com/liberationfonts/liberation-fonts) | 2.1.5, unmodified | SIL Open Font Licence 1.1 | the options window's and the game's text | inside the program; `fonts/LiberationSans-Regular.ttf` on Linux |
 
 ## Backdrop pictures
@@ -20,6 +21,78 @@ AppImage's `usr/share/doc`).
 The backdrop pictures included with the game come from wallpapers whose authors could not be traced;
 they were cropped and tinted for the game. No licence is claimed for them. If you are the author of
 one and want it credited or removed, please [open an issue](../../issues).
+
+## Rust's library
+
+The game is written in Rust, so parts of Rust's own library are compiled into it. The core library is
+copyright (c) The Rust Project Developers, offered under MIT or Apache 2.0 and used here under MIT.
+`compiler_builtins` is under MIT and, for the parts taken from LLVM's compiler-rt after January 2019,
+Apache 2.0 with the LLVM exception; copyright (c) 2009-2016 by the contributors listed in compiler-rt's
+CREDITS.TXT, (c) 2018 Jorge Aparicio and (c) 2005-2020 Rich Felker, et al.
+
+```
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+The core library's tables of Unicode character data are under this licence:
+
+```
+UNICODE LICENSE V3
+
+COPYRIGHT AND PERMISSION NOTICE
+
+Copyright (c) 1991-2024 Unicode, Inc.
+
+NOTICE TO USER: Carefully read the following legal agreement. BY
+DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of data files and any associated documentation (the "Data Files") or
+software and any associated documentation (the "Software") to deal in the
+Data Files or Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, and/or sell
+copies of the Data Files or Software, and to permit persons to whom the
+Data Files or Software are furnished to do so, provided that either (a)
+this copyright and permission notice appear with all copies of the Data
+Files or Software, or (b) this copyright and permission notice appear in
+associated Documentation.
+
+THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+THIRD PARTY RIGHTS.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+FILES OR SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall
+not be used in advertising or otherwise to promote the sale, use or other
+dealings in these Data Files or Software without prior written
+authorization of the copyright holder.
+```
 
 ## Source of the LGPL libraries
 

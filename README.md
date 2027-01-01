@@ -29,13 +29,13 @@ publishers. Deep Sea Tycoon and its content belong to their rights holders.
 - **A better sandbox**: maps up to 254 tiles, numerous terrain styles, custom seeds,
   animal and decor densities, texture palettes, and presets.
 - **Visual polish**: backdrop pictures for every sandbox sea, terrain outside the map edge,
-  optional slope shading, caustics and rock and silt on slopes.
+  slope shading, caustics and rock and silt on slopes.
 - **Air tubes on slopes, ramps and stacked tubes**, up to two per tile with working connections.
 - **Mod support.** A `mods` folder for file overrides (textures, models, sounds, music, texts, tables,
   missions, backdrops), plus mods that add new missions (the *Custom missions* screen)
   and new buildings (the *Mods* tab of the build panel), PNG textures with transparency and Ogg sounds.
   Saves remember which mods they used.
-- **Crash reports** with a minidump on Windows, so bugs can be fixed.
+- **Crash reports** (with a minidump on Windows), so bugs can be fixed.
 
 The full list is in [CHANGELOG.md](CHANGELOG.md).
 
@@ -82,7 +82,7 @@ The game folder can be read-only; nothing is written there.
 | Settings (`settings.ini`, every option with a comment) | `Saved Games\Deep Sea Tycoon\` | `~/.local/share/deep-sea-tycoon/` |
 | Saves and profiles | `...\save_game\` (saves in the original game folder are still found) | `.../save_game/` |
 | Logs | `...\logs\` | `.../logs/` |
-| Crash reports | `...\crashes\` | (no crash handler yet) |
+| Crash reports | `...\crashes\` | `.../crashes/` |
 | Mods | `...\mods\<mod name>\` | `.../mods/<mod name>/` |
 
 Delete `settings.ini` to go back to the defaults. The options window is under *Change video
@@ -114,7 +114,7 @@ Nvidia and Intel cards, Windows 10 and Linux are expected to work but are untest
 Open an [issue](../../issues) and attach:
 
 - `logs\launch.log` and `logs\exit.log` from the folder above,
-- for a crash, the newest `.txt` and `.dmp` from `crashes\`,
+- for a crash, the newest `.txt` (and on Windows `.dmp`) from `crashes\`,
 - your graphics card, driver version and which build (64-bit, 32-bit or Linux) you used.
 
 ## Source
